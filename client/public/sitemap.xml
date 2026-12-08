@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://bizstarter.example/</loc></url>
+  <url><loc>https://bizstarter.example/tools</loc></url>
+  <url><loc>https://bizstarter.example/features</loc></url>
+  <url><loc>https://bizstarter.example/pricing</loc></url>
+  <url><loc>https://bizstarter.example/about</loc></url>
+  <url><loc>https://bizstarter.example/contact</loc></url>
+  <url><loc>https://bizstarter.example/privacy</loc></url>
+  <url><loc>https://bizstarter.example/terms</loc></url>
+  <url><loc>https://bizstarter.example/tools/invoice-generator</loc></url>
+  <url><loc>https://bizstarter.example/tools/receipt-generator</loc></url>
+  <url><loc>https://bizstarter.example/tools/quotation-generator</loc></url>
+  <url><loc>https://bizstarter.example/tools/profit-calculator</loc></url>
+  <url><loc>https://bizstarter.example/tools/markup-calculator</loc></url>
+  <url><loc>https://bizstarter.example/tools/vat-calculator</loc></url>
+  <url><loc>https://bizstarter.example/tools/discount-calculator</loc></url>
+  <url><loc>https://bizstarter.example/tools/break-even-calculator</loc></url>
+</urlset>

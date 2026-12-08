@@ -1,0 +1,18 @@
+export const CONTENT = {
+  'invoice-generator': { example: 'Add "Logo design" (qty 1, ₦150,000) and "Hosting" (qty 12, ₦5,000). Set a 5% discount and your tax rate, and the preview shows every line total, the discount, the tax and the grand total.',
+    faqs: [['Is the invoice generator really free?', 'Yes. You do not need an account and there is no watermark-gated paywall.'], ['Are my invoice details uploaded?', 'No. Invoices are built in your browser. Only an anonymous count of downloads is recorded.'], ['What tax rate should I use?', 'Enter whatever rate applies to you. BizStarter does not assume a rate and this is not tax advice.']] },
+  'receipt-generator': { example: 'Record a ₦45,000 sale paid by bank transfer, add the transaction reference, and download a receipt showing the amount paid and any balance.',
+    faqs: [['What should a receipt include?', 'Business details, date, items, total, amount paid, payment method and a unique receipt number.'], ['Can I issue receipts in USD?', 'Yes. Choose NGN or USD. Amounts are never converted.']] },
+  'quotation-generator': { example: 'Quote a website project with line items, a 10% discount, tax and a "valid until" date, and add your terms and conditions.',
+    faqs: [['How long should a quotation be valid?', 'Many businesses use 7 to 30 days. Set the date that suits your costs and market.'], ['Can I turn a quote into an invoice later?', 'In the free generator, create a new invoice with the same items. Registered users will get one-click conversion in a later release.']] },
+  'profit-calculator': { example: 'Cost ₦600, selling price ₦1,000, 10 units sold, ₦100 other expenses: revenue ₦10,000, cost ₦6,000, net estimated profit ₦3,900, margin 39%.',
+    faqs: [['What is profit margin?', 'Net profit divided by revenue, shown as a percentage.'], ['Is this certified accounting?', 'No. It is an estimate for planning and does not replace professional accounting.']] },
+  'markup-calculator': { example: 'A product costs ₦200 and you want a 25% markup: markup ₦50, selling price ₦250.',
+    faqs: [['Markup vs margin?', 'Markup is profit as a percentage of cost. Margin is profit as a percentage of the selling price, so margin is always lower.']] },
+  'vat-calculator': { example: '₦1,000 at a 10% rate: tax ₦100, total ₦1,100. If ₦1,100 already includes tax, the amount before tax is ₦1,000.',
+    faqs: [['Which rate does the tool use?', 'None by default. You enter the rate. Check current rates and obligations with the relevant tax authority.']] },
+  'discount-calculator': { example: 'An item priced ₦5,000 with a 20% discount sells for ₦4,000, saving ₦1,000.',
+    faqs: [['Can I find a discount from two prices?', 'Not yet. This calculator works from the original price and a percentage.']] },
+  'break-even-calculator': { example: 'Fixed costs ₦10,000, price ₦50, variable cost ₦30: contribution margin ₦20, so you need 500 units (₦25,000 revenue) to break even.',
+    faqs: [['Why does it say price must exceed variable cost?', 'If each unit loses money, adding volume never covers fixed costs, so no break-even point exists.']] },
+}
