@@ -36,5 +36,10 @@
     "nodemailer": "^10.5.0",
     "prisma": "^5.22.0",
     "zod": "^4.6.7"
+  },
+  "allowScripts": {
+    "@prisma/client@5.22.0": true,
+    "@prisma/engines@5.22.0": true,
+    "prisma@5.22.0": true
   }
 }
